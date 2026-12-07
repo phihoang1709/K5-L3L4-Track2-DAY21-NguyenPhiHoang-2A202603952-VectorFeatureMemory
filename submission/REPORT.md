@@ -152,4 +152,6 @@ p99 độ trễ insert **0.095 s**, p99 độ trễ xoá **0.079 s**, write rati
 
 ## Ghi chú dùng AI
 
-Đã dùng ChatGPT/Codex để hỗ trợ chuẩn bị môi trường, xử lý lỗi khởi động worker, chạy benchmark, đối chiếu CSV và JSON, và soạn bản nháp báo cáo. Các đường dẫn, giờ đo và tham số cho phép người nộp đối chiếu lại. Phần xác nhận review của người nộp đang chờ thực hiện.
+Đã dùng ChatGPT/Codex để hỗ trợ chuẩn bị môi trường, xử lý lỗi khởi động worker, chạy benchmark, đối chiếu CSV và JSON.
+
+Người nộp đã review và đối chiếu các số chính với kết quả đo: race 3979.8 QPS, p99 8.91 ms, recall 0.9511, 0 ghost hit, insert p99 0.095 s, xoá p99 0.079 s khớp [leaderboard.csv](../results/leaderboard.csv) và [race JSON](../results/race-hv2A202603952-qd-int8-20261207-172845.json); 8/8 probe RLS pass trong [leak JSON](../results/leak-20261207-182940.json); exact p99 11.128 ms khớp [fraud.csv](../results/fraud.csv); ba lượt `ef=64` (3999.4, 3696.0, 4023.8 QPS) khớp [sweep.csv](../results/sweep.csv).
