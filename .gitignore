@@ -11,5 +11,6 @@ data/*
 !data/SHA256SUMS
 !data/README.md
 .DS_Store
+.opencode/
 *.zip
 results/*.index
